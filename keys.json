@@ -1,0 +1,10 @@
+{
+  "status": "active",
+  "message": "OUTDATED VERSION! PLEASE CONTACT @igfire_2000 FOR NEW ONE <3",
+  "valid_keys": {
+    "OMEGA-TEST-KEY": {
+      "duration": 2592000,
+      "max_uses": 50
+    }
+  }
+}
