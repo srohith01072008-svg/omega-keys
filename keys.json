@@ -2,13 +2,13 @@
   "status": "active",
   "message": "OUTDATED VERSION! PLEASE CONTACT @IGFIRE_2000 FOR NEW ONE <3",
   "valid_keys": {
-    "OMEGA-1DAY-A1B2": {
+    "OMEGA-1DAY-A1B3": {
       "duration": 86400,
-      "max_uses": 1
+      "max_uses": 10000
     },
-    "OMEGA-7DAY-C3D4": {
+    "OMEGA-7DAY-C3D5": {
       "duration": 604800,
-      "max_uses": 3
+      "max_uses": 30000
     },
     "OMEGA-30DAY-E5F6": {
       "duration": 2592000,
